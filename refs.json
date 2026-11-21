@@ -1,0 +1,12 @@
+{
+  "tiers": {
+    "A": ["MY_API_KEY", "MY_SECRET_TOKEN", "MY_DATABASE_PASSWORD"],
+    "B": ["MY_WEBHOOK_URL"],
+    "C": ["MY_PUBLIC_ENDPOINT"]
+  },
+  "notes": {
+    "A": "High-sensitivity credentials: any hit is a potential leak",
+    "B": "Medium-sensitivity: advisory warning only",
+    "C": "Excluded from scanning (public/non-sensitive references)"
+  }
+}

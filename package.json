@@ -1,0 +1,17 @@
+{
+  "name": "dsh-cred-guard",
+  "version": "0.1.9",
+  "description": "Credential truth-value comparison gate for DSH agents — detects credential leaks by literal value matching against resolved references",
+  "main": "index.cjs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dearbld/dsh-cred-guard.git"
+  },
+  "keywords": ["dsh", "cordis", "plugin", "credential", "security", "leak-detection", "guard"],
+  "engines": { "node": ">=18" },
+  "files": ["index.cjs", "refs.json", "README.md", "LICENSE"],
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.1.0"
+  }
+}

@@ -1,0 +1,7 @@
+# Bundle mount declaration for dsh-cred-guard.
+# The DSH plugin loader applies this insert when the package is listed in the
+# profile's bundles. No configuration is required here; the plugin registers
+# the cred_guard_scan tool and reads its REF tiers from refs.json (see README).
+- insert:
+    - id: dsh-cred-guard
+      name: "dsh-cred-guard"

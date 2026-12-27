@@ -10,7 +10,12 @@
   },
   "keywords": ["dsh", "cordis", "plugin", "credential", "security", "leak-detection", "guard"],
   "engines": { "node": ">=18" },
-  "files": ["index.cjs", "refs.json", "README.md", "LICENSE"],
+  "files": ["index.cjs", "refs.json", "cordis.patch.yml", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
   "peerDependencies": {
     "@deepseek-ai/dsh": ">=0.1.0"
   }

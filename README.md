@@ -10,9 +10,21 @@ Detects credential leaks in your workspace by comparing **resolved credential va
 
 ## Install
 
+### From source (currently available)
+
+```bash
+dsh plugin --profile web add git+https://github.com/dearbld/dsh-cred-guard.git
+```
+
+The spec is the GitHub repository address. DSH runs pnpm in the profile directory to fetch the package from git and checks the package's bundle declaration.
+
+### From npm (not yet published)
+
 ```bash
 dsh plugin --profile web add dsh-cred-guard
 ```
+
+This package is not on npm yet; use the source install above. The command will work once the package is published to the npm registry.
 
 ## Configuration
 
